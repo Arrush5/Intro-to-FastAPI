@@ -1,4 +1,4 @@
-# Day 4: Introduction to FastAPI
+# Introduction to FastAPI
 
 This repository contains the code for an introductory project using **FastAPI** and **Uvicorn**, created as part of an internship learning module. It demonstrates how to set up and run a modern, fast (high-performance) web framework for building APIs with Python.
 
